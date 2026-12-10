@@ -319,7 +319,7 @@
                 "saves": 0
             },
             "Joren": {
-                "goals": 5,
+                "goals": 8,
                 "assists": 1,
                 "saves": 0
             },
@@ -329,13 +329,13 @@
                 "saves": 0
             },
             "Jelle": {
-                "goals": 1,
-                "assists": 4,
+                "goals": 4,
+                "assists": 6,
                 "saves": 0
             },
             "Mathias": {
-                "goals": 1,
-                "assists": 2,
+                "goals": 3,
+                "assists": 4,
                 "saves": 0
             },
             "Ruben": {
@@ -349,8 +349,8 @@
                 "saves": 0
             },
             "Koen": {
-                "goals": 0,
-                "assists": 0,
+                "goals": 1,
+                "assists": 1,
                 "saves": 0
             },
             "Yannick": {
@@ -361,7 +361,7 @@
             "Kwinten": {
                 "goals": 0,
                 "assists": 0,
-                "saves": 17
+                "saves": 20
             },
             "Lieven": {
                 "goals": 0,
@@ -385,8 +385,8 @@
             }
         },
         "team": {
-            "goals": 11,
-            "tegen": 17,
+            "goals": 20,
+            "tegen": 21,
             "keeper": "Kwinten",
             "saves": 7
         },
@@ -472,6 +472,50 @@
                     {
                         "maker": "Yannick",
                         "assist": "Tim"
+                    }
+                ]
+            },
+            "": {
+                "goals": 9,
+                "tegen": 4,
+                "keeper": "Kwinten",
+                "saves": 3,
+                "doelpunten": [
+                    {
+                        "maker": "Jelle",
+                        "assist": "Koen"
+                    },
+                    {
+                        "maker": "Jelle",
+                        "assist": "Mathias"
+                    },
+                    {
+                        "maker": "Jelle",
+                        "assist": ""
+                    },
+                    {
+                        "maker": "Joren",
+                        "assist": ""
+                    },
+                    {
+                        "maker": "Joren",
+                        "assist": "Mathias"
+                    },
+                    {
+                        "maker": "Joren",
+                        "assist": "Jelle"
+                    },
+                    {
+                        "maker": "Koen",
+                        "assist": ""
+                    },
+                    {
+                        "maker": "Mathias",
+                        "assist": "Jelle"
+                    },
+                    {
+                        "maker": "Mathias",
+                        "assist": ""
                     }
                 ]
             }
